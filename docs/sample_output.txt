@@ -1,0 +1,28 @@
+Rows read: 453 | consolidated: 445 | errors: 8 | warnings: 2
+
+Region           2026-01     2026-02     2026-03     2026-04     2026-05     2026-06         Total
+North           5,251.21    8,525.04   23,199.47   24,465.39    4,810.39   22,359.84     88,611.34
+Northeast      15,120.55   28,671.33   47,615.85  107,779.89   33,989.30   65,600.28    298,777.20
+Midwest        35,449.73   43,546.06   77,738.73   83,312.34   15,948.98   46,981.05    302,976.89
+Southeast     132,802.95   90,368.09  117,976.13   39,506.19  147,394.32  137,724.89    665,772.57
+South          27,786.60   78,897.25   79,873.10   59,006.42   60,104.38   50,192.88    355,860.63
+Total         216,411.04  250,007.77  346,403.28  314,070.23  262,247.37  322,858.94  1,711,998.63
+
+Average ticket: 3,847.19
+Top products:
+  Cordless drill              883,790.95
+  Torque wrench               397,563.35
+  Digital caliper             124,562.80
+  Industrial lubricant 5L     122,888.00
+  Hydraulic hose 1/2in         57,508.05
+Issues:
+  [ERROR] 2026-01!5 INV-202601-0043 Region: Region '(blank)' is not in the ValidRegions list
+  [WARNING] 2026-01!12 INV-202601-0039 Discount: Discount 45% is above the policy maximum of 30%
+  [ERROR] 2026-02!9 INV-202602-0044 Quantity: Quantity must be a positive whole number
+  [ERROR] 2026-03!4 INV-202603-0035 InvoiceID: Duplicate InvoiceID (first seen at 2026-03!2)
+  [ERROR] 2026-03!17 INV-202603-0009 Date: Date 2026-04-04 is outside the sheet month 2026-03
+  [ERROR] 2026-04!6 INV-202604-0002 Discount: Discount must be between 0% and 100%
+  [ERROR] 2026-05!10 INV-202605-0031 UnitPrice: UnitPrice must be greater than zero
+  [ERROR] 2026-05!22 INV-202605-0013 Region: Region 'Mercosur' is not in the ValidRegions list
+  [WARNING] 2026-06!8 INV-202606-0063 Discount: Discount 40% is above the policy maximum of 30%
+  [ERROR] 2026-06!14 INV-202606-0028 Date: Date is missing or not a valid date
